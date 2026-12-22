@@ -1,0 +1,56 @@
+.img-1{
+  position: absolute;
+  width: 25%;
+  height: 65%;
+  display:block;
+  margin-left: 37%;
+ bottom: 100%;
+  top: 20px;
+  left: 20px;
+}
+body{
+  background-color: #615b5b;
+}
+.img-0{
+  margin-top: 10%;
+  width: 50%;
+  height: 50%;
+  display:block;
+  margin-left: 26%;
+}
+.product-name{
+  margin-left: 39%;
+  position: absolute;
+  top:70%;
+  left:5px;
+}
+
+.product-name h3 ,h4 {
+  width: 100%;
+  max-width: 450px; 
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  box-sizing: border-box;
+  
+}
+.product-name h3{
+  text-align: center;
+  margin-right: 55px;
+}
+.Options{
+  position: absolute;
+  gap: 20px;
+  display: flex;
+  margin-left: 48%;
+  top: 100%;
+ 
+}
+.option{
+  background-color: blue;
+}
+.option-1{
+  background-color: crimson;
+}
+.option-2{
+  background-color: pink;
+}
